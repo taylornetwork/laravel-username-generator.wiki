@@ -1,2 +1,0 @@
-# Larvel Username Generator Documentation
-
