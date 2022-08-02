@@ -8,6 +8,8 @@ Details of all the config options, select one from the list to view more details
 - [Character Case (`'case'`)](#character-case)
 - [Separator (`'separator'`)](#separator)
 - [Model (`'model'`)](#model)
+- [Username Column (`'column'`)](#username-column)
+- [Validate Characters (`'validate_characters'`)](#validate-characters)
 - [Allowed Characters (`'allowed_characters'`)](#allowed_characters)
 - [Character Encoding (`'encoding'`)](#character-encoding)
 - [Convert to ASCII (`'convert_to_ascii'`)](#convert-to-ascii)
@@ -145,7 +147,7 @@ Suggested:
 
 **Notes:**
 
-- Uses the [Illuminate\Support\Str](https://github.com/illuminate/support/blob/master/Str.php) class behind the scenes. You can use any string function that accepts 1 parameter and returns the transformed text.
+- Uses the [Illuminate\Support\Str](https://github.com/illuminate/support/blob/master/Str.php) class behind the scenes. You can use any [string function](https://laravel.com/docs/master/helpers#strings-method-list) that accepts 1 parameter and returns the transformed text.
 - Ignore using `'mixed'` (or any other value).
 
 
@@ -195,6 +197,40 @@ Model to check username's uniqueness against.
 **Notes:**
 
 - Model **must** use the [`FindSimilarUsernames`](#) trait.
+
+
+## Username Column
+
+**Key:** `'column'`
+
+**Type:** `String`
+
+**Default Value:**
+
+```php
+'username'
+```
+
+**Description:**
+
+Username column to use for unique check on model.
+
+
+## Validate Characters
+
+**Key:** `'validate_characters'`
+
+**Type:** `Boolean`
+
+**Default Value:**
+
+```php
+true
+```
+
+**Description:**
+
+Should we validate characters with RegEx? Will use the `'allowed_characters'` as the expression.
 
 
 ## Allowed Characters
