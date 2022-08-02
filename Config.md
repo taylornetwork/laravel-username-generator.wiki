@@ -1,5 +1,3 @@
-# Config
-
 Details of all the config options, select one from the list to view more details.
 
 - [Unique (`'unique'`)](#unique)
