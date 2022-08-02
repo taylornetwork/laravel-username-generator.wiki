@@ -105,8 +105,6 @@ public function create(array $input)
 
 By default the validation rules can be pretty relaxed, as the generator will auto-populate that field if it's missing or not unique.
 
+---
 
-
-<div style="text-align: right;">
 [Next (Basic Usage)](https://github.com/taylornetwork/laravel-username-generator/wiki/Basic-Usage)
-</div>	
